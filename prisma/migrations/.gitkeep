@@ -1,0 +1,12 @@
+// Prisma setup file for migrations
+// This directory will contain auto-generated migration files
+// Migrations are created using: npx prisma migrate dev --name {migration_name}
+
+// Initial schema migration will be created when you run:
+// npx prisma migrate dev
+
+// To apply migrations:
+// npx prisma migrate deploy
+
+// To reset database (development only):
+// npx prisma migrate reset
